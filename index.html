@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<title>Certificate Generator</title>
+<link rel="stylesheet" href="employment-style.css">
+
+</head>
+<body>
+<video src="Image/background-vid.mp4" autoplay muted loop id="background-video"></video>
+<h1>Certificate of Employmeent Generator</h1>
+<div class="card" id="inputForm">
+  <label class="label-employee-name">Employee Name:</label><br />
+  <input type="text" id="employeeName" /><br /><br />
+
+  <label class="label-position">Position:</label><br />
+  <input type="text" id="position"  /><br /><br />
+
+  <label class="label-department">Department:</label><br />
+  <input type="text" id="department"  /><br /><br />
+
+  <label class="label-date-hired">Date Hired:</label><br />
+  <input type="date" id="dateHired"  /><br /><br />
+
+  <label class="label-date-resign">Date Resigned (if applicable):</label><br />
+  <input type="date" id="dateResigned" /><br /><br />
+
+  <label class="label-hr-manager">HR Manager:</label><br />
+  <input type="text" id="hrManager"  /><br /><br />
+
+  <button onclick="generateCertificate()">Generate Certificate</button>
+</div>
+
+<div id="certificateOutput"></div>
+
+</body>
+<script src="generate.js"></script>
+</html>
